@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudBite | Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Cloud<span>Bite</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+        <h1>Checkout</h1>
+        <p class="cart-subtitle">Enter your delivery details.</p>
+
+        <div class="checkout-form">
+
+            <form id="checkoutForm">
+
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName"
+                       placeholder="Enter your name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                       placeholder="Enter your phone number"
+                       pattern="[0-9]{10}" required>
+
+                <label for="address">Delivery Address</label>
+                <textarea id="address"
+                          placeholder="Enter your complete address"
+                          required></textarea>
+
+                <label for="payment">Payment Method</label>
+                <select id="payment" required>
+                    <option value="">Select payment method</option>
+                    <option value="Cash on Delivery">Cash on Delivery</option>
+                </select>
+
+                <button type="submit" class="checkout-btn">
+                    Place Order
+                </button>
+
+            </form>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CloudBite | Cloud-Based Food Ordering System</p>
+    </footer>
+
+    <script src="js/checkout.js"></script>
+
+</body>
+</html>

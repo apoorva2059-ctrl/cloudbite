@@ -1,0 +1,12 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e8eee5"/>
+  <circle cx="400" cy="245" r="145" fill="#ffffff"/>
+  <circle cx="400" cy="245" r="120" fill="#d8e8d4"/>
+  <circle cx="400" cy="245" r="90" fill="#f5f8f1"/>
+  <path d="M350 190 L450 190 L470 300 L330 300 Z" fill="#a6c8a0"/>
+  <circle cx="370" cy="225" r="15" fill="#4d855b"/>
+  <circle cx="430" cy="255" r="15" fill="#4d855b"/>
+  <circle cx="390" cy="275" r="12" fill="#4d855b"/>
+  <text x="400" y="440" font-family="Arial" font-size="30" text-anchor="middle" fill="#245c3a">CloudBite</text>
+</svg>
